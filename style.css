@@ -1,0 +1,148 @@
+/* Reset & base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #030024 url("https://i.imgur.com/9ws3oQX.png") no-repeat center center fixed; /* dark galaxy bg */
+  background-size: cover;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+/* Starry background layers */
+.stars {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: radial-gradient(ellipse at center, #000000, #000033 70%);
+  z-index: -2;
+}
+
+.twinkling {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background-image: radial-gradient(white 1px, transparent 1px);
+  background-size: 60px 60px;
+  z-index: -1;
+  animation: twinkle 10s linear infinite;
+}
+
+@keyframes twinkle {
+  0% { opacity: 0.5; }
+  50% { opacity: 1; }
+  100% { opacity: 0.5; }
+}
+
+main {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Hero section */
+.hero {
+  text-align: center;
+  padding: 4rem 0 3rem;
+}
+
+.hero-title {
+  font-size: 2.8rem;
+  color: #ffffff;
+  text-shadow: 0 0 10px #6a00ff, 0 0 20px #00e0ff;
+}
+
+.hero-subtitle {
+  font-size: 1.2rem;
+  color: #a0e7ff;
+  margin-top: 0.5rem;
+}
+
+/* Sections */
+.section {
+  margin: 3rem 0;
+}
+
+.section h2 {
+  font-size: 1.8rem;
+  color: #00e0ff;
+  margin-bottom: 1rem;
+  border-left: 4px solid #6a00ff;
+  padding-left: 0.8rem;
+}
+
+/* Skills list */
+.skills ul {
+  list-style: none;
+}
+.skills li {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  margin: 0.3rem;
+  background: rgba(106, 0, 255, 0.2);
+  border-radius: 20px;
+  border: 1px solid rgba(106, 0, 255, 0.5);
+}
+
+/* Projects */
+.projects .project-card {
+  background: rgba(20, 0, 50, 0.7);
+  padding: 1.5rem;
+  margin-bottom: 1.2rem;
+  border-radius: 12px;
+  border: 1px solid rgba(0, 224, 255, 0.3);
+}
+.projects .project-card h3 {
+  color: #00e0ff;
+  margin-bottom: 0.5rem;
+}
+.projects .project-card a {
+  margin-right: 1rem;
+  color: #00e0ff;
+  text-decoration: none;
+}
+.projects .project-card a:hover {
+  text-decoration: underline;
+}
+
+/* Contact form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+  background: rgba(30, 0, 70, 0.7);
+  border: 1px solid rgba(106, 0, 255, 0.5);
+  color: #e0e0e0;
+  border-radius: 6px;
+}
+
+.contact-form button {
+  padding: 0.8rem 1.5rem;
+  background: linear-gradient(135deg, #6a00ff, #00e0ff);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.contact-form button:hover {
+  opacity: 0.9;
+}
+
+/* Footer */
+.footer {
+  padding: 2rem 0;
+  text-align: center;
+  color: #a0a0e0;
+  font-size: 0.9rem;
+}
